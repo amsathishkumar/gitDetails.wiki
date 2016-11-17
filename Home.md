@@ -2,7 +2,7 @@ Welcome to the gitDetails wiki!
 
 **Delete the commit**
 1.	#reset  
-a.	git reset --soft HEAD~1
+ a.	git reset --soft HEAD~1
 2.	git reset --hard db5df2
 3.	git add <files>
 4.	git commit –amend
